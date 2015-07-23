@@ -1,10 +1,8 @@
-#Installation and Usage Instructions - Beta 0.9.0
-
-# Installation and Usage Instructions - Beta 0.9.0 #
+# Installation and Usage Instructions - v1.0 and Beta 0.9.0 #
 
 ## Installation ##
 
-To "install", simply download the latest release from the [download section](http://code.google.com/p/adasim/downloads/list).
+To install, simply download the [latest release] (https://github.com/brunyuriy/adasim/blob/master/releases/adasim-1.0.0-509.jar?raw=true).
 
 ## Usage ##
 
@@ -40,4 +38,4 @@ The full commandline options for the generator are documented [here](Generator.m
 
 To run multiple randomly generated simulations at once, you can use the scripts provided in the directory resources/scripts in the source download.
 
-Their usage is documented [here](Scripts.md).
+Their usage is documented [here](https://github.com/brunyuriy/adasim/wiki/Scripts).
